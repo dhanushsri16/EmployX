@@ -1,5 +1,6 @@
 {
   "scripts": {
+    "start": "node express.js",
     "dev": "nodemon express.js"
   },
   "dependencies": {
