@@ -48,8 +48,8 @@ function Register() {
                 formData.append('profileImage', profileImage);
             }
 
-            const response = await fetch(
-                '${API_URL}/register',
+const response = await fetch(
+    `${API_URL}/register`,
                 {
                     method: 'POST',
                     body: formData
