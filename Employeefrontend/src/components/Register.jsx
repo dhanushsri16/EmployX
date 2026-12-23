@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-
+import API_URL from '../api';
 function Register() {
     const navigate = useNavigate();
 
@@ -49,7 +49,7 @@ function Register() {
             }
 
             const response = await fetch(
-                'http://localhost:3000/register',
+                '${API_URL}/register',
                 {
                     method: 'POST',
                     body: formData

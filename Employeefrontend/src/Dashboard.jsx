@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-
-const API = 'http://localhost:3000/employees';
+import API_URL from './api';
+const API = `${API_URL}/employees`;
 
 function Dashboard() {
   const navigate = useNavigate();
