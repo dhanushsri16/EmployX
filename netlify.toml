@@ -1,0 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# The site is the Vite app in Employeefrontend. The Express API in express/ is hosted separately.
+[build]
+  base = "Employeefrontend"
+  # Install here too: some deploys run this command without installing the packages in the base directory first.
+  command = "npm ci && npm run build"
+  publish = "dist"
+
+[build.environment]
+  # Vite 8 needs Node 22.12 or later on the 22 line; the locked ESLint dependencies need 22.18 or later.
+  NODE_VERSION = "22"
